@@ -7,7 +7,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 
 ## 📈 Estatísticas
-
 ![](https://github-readme-stats.vercel.app/api?username=Danyebert&show_icons=true&theme=tokyonight)
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Danyebert&layout=compact&theme=tokyonight)
